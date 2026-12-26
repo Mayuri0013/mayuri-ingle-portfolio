@@ -46,6 +46,20 @@ section{padding:100px 7vw;max-width:1600px;margin:auto}.section-head{display:fle
 @media(max-width:620px){body{cursor:auto}.cursor,.cursor-dot{display:none}a,button{cursor:pointer}nav{height:64px;padding:0 5vw}.navlinks{display:none}.nav-cta{font-size:9px}.hero{height:760px;min-height:760px;padding:0 5vw}.hero-topline{top:22px;left:5vw;right:5vw;font-size:8px}.hero-topline .available{max-width:120px;text-align:right}.hero-orbit{width:86vw;top:35%}.character{height:60%;max-width:115vw;left:56%;bottom:95px}.hero-word{font-size:23vw;bottom:78px;letter-spacing:-.1em}.hero-copy{left:6vw;right:6vw;bottom:78px;max-width:310px}.hero-copy h1{font-size:45px;margin:10px 0}.hero-copy p{font-size:11px;max-width:290px;line-height:1.6}.hero-copy .eyebrow{font-size:8px}.hero-actions{margin-top:14px}.pill{font-size:9px;padding:10px 13px}.hero-note{display:none}.hero-bottom{font-size:7px;left:5vw;right:5vw;bottom:15px}.spark.one{left:10%;top:28%}.spark.two{right:10%;top:35%}.ticker{font-size:9px}section{padding:72px 6vw}.section-head{align-items:start;flex-direction:column;margin-bottom:28px}.section-note{max-width:300px}.section-head h2{font-size:48px}.about-card{padding:25px;min-height:260px}.about-card h3{font-size:25px}.principles{grid-template-columns:1fr}.principle{min-height:120px}.skills{padding-left:6vw;padding-right:6vw}.skill{font-size:11px;padding:11px 14px}.projects-grid{grid-template-columns:1fr}.project{min-height:225px;padding:23px}.project h3{font-size:25px}.time-item{grid-template-columns:80px 1fr;gap:12px}.time-item h3{font-size:17px}.beyond{grid-template-columns:1fr;padding:27px;margin-top:35px}.beyond h3{font-size:26px}.contact{padding:70px 6vw}.contact-inner{align-items:start;flex-direction:column}.contact h2{font-size:64px}.contact-links{width:100%}footer{padding:20px 6vw;font-size:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ticker span{animation:none}*{transition:none!important}}
 </style>
+<style>
+/* Phone layout fix */
+@media (max-width:620px){
+ .hero{height:calc(100svh - 64px);min-height:640px}
+ .hero-topline{flex-direction:column;gap:4px;top:16px}
+ .hero-topline .available{max-width:none;text-align:left}
+ .hero-word{top:66px;bottom:auto;left:0;width:100%;font-size:17vw;letter-spacing:-.08em;transform:scaleY(1.25);transform-origin:top}
+ .character{left:50%;bottom:205px;height:calc(100% - 350px);width:100%;max-width:100%;object-fit:contain;object-position:bottom}
+ .hero-copy{left:6vw;right:6vw;bottom:42px;max-width:none}
+ .hero-copy h1{font-size:40px}
+ .hero-copy p{font-size:13px;max-width:none}
+ .spark.one{top:28%}.spark.two{top:34%}
+}
+</style>
 </head>
 <body>
 <div class="cursor" id="cursor"></div><div class="cursor-dot" id="cursorDot"></div>
@@ -77,7 +91,7 @@ section{padding:100px 7vw;max-width:1600px;margin:auto}.section-head{display:fle
  <div class="journey"><div class="journey-intro"><p>I believe the best learning happens when you get involved: contribute, collaborate, ask questions, and try things before you feel completely ready.</p><a class="pill" href="https://www.linkedin.com/in/mayuri-ingle-508a62384" target="_blank" rel="noreferrer">More on LinkedIn ↗</a></div>
  <div class="timeline">
  <article class="time-item"><time>CURRENT</time><div><h3>Mozilla Campus Club — Tech Team</h3><p>Contributing as part of the tech team and continuing to grow through community projects and hands-on technical work.</p></div></article>
- <article class="time-item"><time>CURRENT</time><div><h3>Kshitij — Design Head</h3><p>Leading the design direction and creative work for the college magazine team.</p></div></article>
+ <article class="time-item"><time>CURRENT</time><div><h3>Kshitij, CCOEW’s Official Annual Magazine — Design Head</h3><p>Leading the design direction and creative work for Cummins College’s official annual magazine.</p></div></article>
  <article class="time-item"><time>FIRST YEAR</time><div><h3>Mozilla Campus Club — Design Team</h3><p>Started my Mozilla Campus Club journey with the design team, contributing a visual and creative perspective.</p></div></article>
  <article class="time-item"><time>EDUCATION</time><div><h3>Computer Engineering — Cummins College, Pune</h3><p>Studying Computer Engineering and building foundations in programming, data structures, databases and core computer science. <span class="academic-inline">CURRENT CGPA · 9+</span></p></div></article>
  </div></div>
